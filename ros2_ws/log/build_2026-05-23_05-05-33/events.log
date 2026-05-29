@@ -1,0 +1,319 @@
+[0.000000] (-) TimerEvent: {}
+[0.000160] (my_first_package) JobQueued: {'identifier': 'my_first_package', 'dependencies': OrderedDict()}
+[0.000429] (turtlesim) JobQueued: {'identifier': 'turtlesim', 'dependencies': OrderedDict()}
+[0.000550] (my_first_package) JobStarted: {'identifier': 'my_first_package'}
+[0.004881] (turtlesim) JobStarted: {'identifier': 'turtlesim'}
+[0.099616] (-) TimerEvent: {}
+[0.102298] (turtlesim) JobProgress: {'identifier': 'turtlesim', 'progress': 'cmake'}
+[0.103683] (turtlesim) JobProgress: {'identifier': 'turtlesim', 'progress': 'build'}
+[0.104893] (turtlesim) Command: {'cmd': ['/usr/bin/cmake', '--build', '/root/ros2_ws/build/turtlesim', '--', '-j8', '-l8'], 'cwd': '/root/ros2_ws/build/turtlesim', 'env': OrderedDict([('HOSTNAME', '7437260acce2'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/root/ros2_ws/install/turtlesim/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/root/ros2_ws'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/root/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('VNC_GEOMETRY', '1440x900x24'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_fastrtps_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/root/ros2_ws/install/turtlesim:/root/ros2_ws/install/my_first_package:/opt/ros/humble'), ('DEBIAN_FRONTEND', 'noninteractive'), ('COLCON_WS', '/root/ros2_ws'), ('NOVNC_PORT', '6080'), ('PWD', '/root/ros2_ws/build/turtlesim'), ('LC_ALL', 'en_US.UTF-8'), ('PYTHONPATH', '/root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages:/root/ros2_ws/build/my_first_package:/root/ros2_ws/install/my_first_package/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/ros2_ws/install/turtlesim:/root/ros2_ws/install/my_first_package:/opt/ros/humble'), ('VNC_PORT', '5901')]), 'shell': False}
+[0.198813] (turtlesim) StdoutLine: {'line': b'[  1%] Built target turtlesim__rs\n'}
+[0.200746] (turtlesim) StdoutLine: {'line': b'[  2%] Built target turtlesim__cpp\n'}
+[0.201141] (-) TimerEvent: {}
+[0.212911] (turtlesim) StdoutLine: {'line': b'[ 12%] Built target turtlesim__rosidl_generator_c\n'}
+[0.219312] (turtlesim) StdoutLine: {'line': b'[ 12%] Built target ament_cmake_python_symlink_turtlesim\n'}
+[0.289483] (my_first_package) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/root/ros2_ws/build/my_first_package/build', '--no-deps', 'symlink_data'], 'cwd': '/root/ros2_ws/build/my_first_package', 'env': {'HOSTNAME': '7437260acce2', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/root/ros2_ws/install/turtlesim/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/root', 'OLDPWD': '/root/ros2_ws', 'ROS_PYTHON_VERSION': '3', 'COLCON_PREFIX_PATH': '/root/ros2_ws/install', 'ROS_DISTRO': 'humble', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'VNC_GEOMETRY': '1440x900x24', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'RMW_IMPLEMENTATION': 'rmw_fastrtps_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/root/ros2_ws/install/turtlesim:/root/ros2_ws/install/my_first_package:/opt/ros/humble', 'DEBIAN_FRONTEND': 'noninteractive', 'COLCON_WS': '/root/ros2_ws', 'NOVNC_PORT': '6080', 'PWD': '/root/ros2_ws/build/my_first_package', 'LC_ALL': 'en_US.UTF-8', 'PYTHONPATH': '/root/ros2_ws/build/my_first_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/my_first_package/lib/python3.10/site-packages:/root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages:/root/ros2_ws/build/my_first_package:/root/ros2_ws/install/my_first_package/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/root/ros2_ws/install/turtlesim', 'VNC_PORT': '5901'}, 'shell': False}
+[0.294392] (turtlesim) StdoutLine: {'line': b'[ 34%] Built target turtlesim__rosidl_typesupport_fastrtps_cpp\n'}
+[0.294761] (turtlesim) StdoutLine: {'line': b'[ 34%] Built target turtlesim__rosidl_typesupport_introspection_cpp\n'}
+[0.298919] (turtlesim) StdoutLine: {'line': b'[ 53%] Built target turtlesim__rosidl_typesupport_cpp\n'}
+[0.299408] (turtlesim) StdoutLine: {'line': b'[ 53%] Built target turtlesim__rosidl_typesupport_introspection_c\n'}
+[0.301666] (-) TimerEvent: {}
+[0.308041] (turtlesim) StdoutLine: {'line': b'[ 71%] Built target turtlesim__rosidl_typesupport_c\n'}
+[0.309177] (turtlesim) StdoutLine: {'line': b'[ 72%] Built target turtlesim__rosidl_typesupport_fastrtps_c\n'}
+[0.374949] (turtlesim) StdoutLine: {'line': b'[ 76%] Built target turtle_teleop_key\n'}
+[0.376398] (turtlesim) StdoutLine: {'line': b'[ 76%] Built target draw_square\n'}
+[0.377087] (turtlesim) StdoutLine: {'line': b'[ 78%] Built target turtlesim\n'}
+[0.377990] (turtlesim) StdoutLine: {'line': b'[ 81%] Built target mimic\n'}
+[0.380150] (turtlesim) StdoutLine: {'line': b'[ 84%] Built target turtlesim_node\n'}
+[0.393753] (turtlesim) StdoutLine: {'line': b'running egg_info\n'}
+[0.394074] (turtlesim) StdoutLine: {'line': b'writing turtlesim.egg-info/PKG-INFO\n'}
+[0.394506] (turtlesim) StdoutLine: {'line': b'writing dependency_links to turtlesim.egg-info/dependency_links.txt\n'}
+[0.394978] (turtlesim) StdoutLine: {'line': b'writing top-level names to turtlesim.egg-info/top_level.txt\n'}
+[0.402631] (-) TimerEvent: {}
+[0.403217] (turtlesim) StdoutLine: {'line': b"reading manifest file 'turtlesim.egg-info/SOURCES.txt'\n"}
+[0.404625] (turtlesim) StdoutLine: {'line': b'[ 85%] Built target turtlesim__py\n'}
+[0.405640] (turtlesim) StdoutLine: {'line': b"writing manifest file 'turtlesim.egg-info/SOURCES.txt'\n"}
+[0.422229] (my_first_package) StdoutLine: {'line': b'running develop\n'}
+[0.425401] (turtlesim) StdoutLine: {'line': b'[ 85%] Built target ament_cmake_python_build_turtlesim_egg\n'}
+[0.444206] (turtlesim) StdoutLine: {'line': b'[ 94%] Built target turtlesim__rosidl_generator_py\n'}
+[0.484714] (turtlesim) StdoutLine: {'line': b'[ 99%] Built target turtlesim__rosidl_typesupport_fastrtps_c__pyext\n'}
+[0.485375] (turtlesim) StdoutLine: {'line': b'[100%] Built target turtlesim__rosidl_typesupport_introspection_c__pyext\n'}
+[0.486982] (turtlesim) StdoutLine: {'line': b'[100%] Built target turtlesim__rosidl_typesupport_c__pyext\n'}
+[0.498059] (my_first_package) StdoutLine: {'line': b'running egg_info\n'}
+[0.498625] (my_first_package) StdoutLine: {'line': b'writing my_first_package.egg-info/PKG-INFO\n'}
+[0.499082] (my_first_package) StdoutLine: {'line': b'writing dependency_links to my_first_package.egg-info/dependency_links.txt\n'}
+[0.499556] (my_first_package) StdoutLine: {'line': b'writing entry points to my_first_package.egg-info/entry_points.txt\n'}
+[0.500213] (my_first_package) StdoutLine: {'line': b'writing requirements to my_first_package.egg-info/requires.txt\n'}
+[0.500651] (my_first_package) StdoutLine: {'line': b'writing top-level names to my_first_package.egg-info/top_level.txt\n'}
+[0.503623] (-) TimerEvent: {}
+[0.504233] (my_first_package) StdoutLine: {'line': b"reading manifest file 'my_first_package.egg-info/SOURCES.txt'\n"}
+[0.506623] (my_first_package) StdoutLine: {'line': b"writing manifest file 'my_first_package.egg-info/SOURCES.txt'\n"}
+[0.507530] (my_first_package) StdoutLine: {'line': b'running build_ext\n'}
+[0.507996] (my_first_package) StdoutLine: {'line': b'Creating /root/ros2_ws/install/my_first_package/lib/python3.10/site-packages/my-first-package.egg-link (link to .)\n'}
+[0.509800] (my_first_package) StdoutLine: {'line': b'Installing my_first_node script to /root/ros2_ws/install/my_first_package/lib/my_first_package\n'}
+[0.510507] (turtlesim) CommandEnded: {'returncode': 0}
+[0.511387] (my_first_package) StdoutLine: {'line': b'Installing my_publisher script to /root/ros2_ws/install/my_first_package/lib/my_first_package\n'}
+[0.512350] (my_first_package) StdoutLine: {'line': b'Installing my_subscriber script to /root/ros2_ws/install/my_first_package/lib/my_first_package\n'}
+[0.513554] (turtlesim) JobProgress: {'identifier': 'turtlesim', 'progress': 'install'}
+[0.513601] (my_first_package) StdoutLine: {'line': b'\n'}
+[0.513821] (my_first_package) StdoutLine: {'line': b'Installed /root/ros2_ws/build/my_first_package\n'}
+[0.513962] (my_first_package) StdoutLine: {'line': b'running symlink_data\n'}
+[0.523744] (turtlesim) Command: {'cmd': ['/usr/bin/cmake', '--install', '/root/ros2_ws/build/turtlesim'], 'cwd': '/root/ros2_ws/build/turtlesim', 'env': OrderedDict([('HOSTNAME', '7437260acce2'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/root/ros2_ws/install/turtlesim/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/root/ros2_ws'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/root/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('VNC_GEOMETRY', '1440x900x24'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_fastrtps_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/root/ros2_ws/install/turtlesim:/root/ros2_ws/install/my_first_package:/opt/ros/humble'), ('DEBIAN_FRONTEND', 'noninteractive'), ('COLCON_WS', '/root/ros2_ws'), ('NOVNC_PORT', '6080'), ('PWD', '/root/ros2_ws/build/turtlesim'), ('LC_ALL', 'en_US.UTF-8'), ('PYTHONPATH', '/root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages:/root/ros2_ws/build/my_first_package:/root/ros2_ws/install/my_first_package/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/ros2_ws/install/turtlesim:/root/ros2_ws/install/my_first_package:/opt/ros/humble'), ('VNC_PORT', '5901')]), 'shell': False}
+[0.529507] (my_first_package) CommandEnded: {'returncode': 0}
+[0.531169] (turtlesim) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[0.531836] (turtlesim) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[0.532231] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/ament_index/resource_index/rosidl_interfaces/turtlesim\n'}
+[0.537088] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail/rotate_absolute__functions.h\n'}
+[0.537402] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail/rotate_absolute__struct.h\n'}
+[0.537726] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail/rotate_absolute__type_support.h\n'}
+[0.538149] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/rotate_absolute.h\n'}
+[0.538493] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/color.h\n'}
+[0.538918] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/color__functions.h\n'}
+[0.539472] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/color__struct.h\n'}
+[0.539798] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/color__type_support.h\n'}
+[0.540132] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/pose__functions.h\n'}
+[0.540440] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/pose__struct.h\n'}
+[0.540732] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/pose__type_support.h\n'}
+[0.541240] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/pose.h\n'}
+[0.541616] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/rosidl_generator_c__visibility_control.h\n'}
+[0.542171] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/kill__functions.h\n'}
+[0.542536] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/kill__struct.h\n'}
+[0.542939] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/kill__type_support.h\n'}
+[0.543506] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/set_pen__functions.h\n'}
+[0.544432] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/set_pen__struct.h\n'}
+[0.544652] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/set_pen__type_support.h\n'}
+[0.545072] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/spawn__functions.h\n'}
+[0.545346] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/spawn__struct.h\n'}
+[0.545819] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/spawn__type_support.h\n'}
+[0.546055] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_absolute__functions.h\n'}
+[0.546783] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_absolute__struct.h\n'}
+[0.547075] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_absolute__type_support.h\n'}
+[0.547533] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_relative__functions.h\n'}
+[0.547827] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_relative__struct.h\n'}
+[0.548110] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_relative__type_support.h\n'}
+[0.548288] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/kill.h\n'}
+[0.548486] (my_first_package) JobEnded: {'identifier': 'my_first_package', 'rc': 0}
+[0.549259] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/set_pen.h\n'}
+[0.549516] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/spawn.h\n'}
+[0.549825] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/teleport_absolute.h\n'}
+[0.550070] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/teleport_relative.h\n'}
+[0.550217] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/environment/library_path.sh\n'}
+[0.550336] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/environment/library_path.dsv\n'}
+[0.554831] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail/rotate_absolute__rosidl_typesupport_fastrtps_c.h\n'}
+[0.555068] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/color__rosidl_typesupport_fastrtps_c.h\n'}
+[0.555435] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/pose__rosidl_typesupport_fastrtps_c.h\n'}
+[0.555685] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[0.555929] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/kill__rosidl_typesupport_fastrtps_c.h\n'}
+[0.556162] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/set_pen__rosidl_typesupport_fastrtps_c.h\n'}
+[0.556425] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/spawn__rosidl_typesupport_fastrtps_c.h\n'}
+[0.556728] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_absolute__rosidl_typesupport_fastrtps_c.h\n'}
+[0.557087] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_relative__rosidl_typesupport_fastrtps_c.h\n'}
+[0.559026] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail/rotate_absolute__builder.hpp\n'}
+[0.559287] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail/rotate_absolute__struct.hpp\n'}
+[0.559513] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail/rotate_absolute__traits.hpp\n'}
+[0.559769] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail/rotate_absolute__type_support.hpp\n'}
+[0.560039] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/rotate_absolute.hpp\n'}
+[0.560273] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/color.hpp\n'}
+[0.560488] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/color__builder.hpp\n'}
+[0.560705] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/color__struct.hpp\n'}
+[0.560917] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/color__traits.hpp\n'}
+[0.561125] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/color__type_support.hpp\n'}
+[0.561363] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/pose__builder.hpp\n'}
+[0.561572] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/pose__struct.hpp\n'}
+[0.561776] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/pose__traits.hpp\n'}
+[0.562000] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/pose__type_support.hpp\n'}
+[0.562225] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/pose.hpp\n'}
+[0.562520] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[0.562759] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/kill__builder.hpp\n'}
+[0.562974] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/kill__struct.hpp\n'}
+[0.563181] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/kill__traits.hpp\n'}
+[0.563400] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/kill__type_support.hpp\n'}
+[0.563622] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/set_pen__builder.hpp\n'}
+[0.564235] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/set_pen__struct.hpp\n'}
+[0.564448] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/set_pen__traits.hpp\n'}
+[0.564679] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/set_pen__type_support.hpp\n'}
+[0.564897] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/spawn__builder.hpp\n'}
+[0.565110] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/spawn__struct.hpp\n'}
+[0.565429] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/spawn__traits.hpp\n'}
+[0.565779] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/spawn__type_support.hpp\n'}
+[0.566030] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_absolute__builder.hpp\n'}
+[0.566366] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_absolute__struct.hpp\n'}
+[0.566609] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_absolute__traits.hpp\n'}
+[0.566858] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_absolute__type_support.hpp\n'}
+[0.567078] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_relative__builder.hpp\n'}
+[0.567293] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_relative__struct.hpp\n'}
+[0.567525] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_relative__traits.hpp\n'}
+[0.567770] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_relative__type_support.hpp\n'}
+[0.567998] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/kill.hpp\n'}
+[0.568243] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/set_pen.hpp\n'}
+[0.568478] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/spawn.hpp\n'}
+[0.568714] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/teleport_absolute.hpp\n'}
+[0.568984] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/teleport_relative.hpp\n'}
+[0.571730] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail/rotate_absolute__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.572091] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/color__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.572298] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/pose__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.572500] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[0.572726] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/kill__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.572970] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/set_pen__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.573202] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/spawn__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.573433] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_absolute__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.573919] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_relative__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.575076] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail/rotate_absolute__rosidl_typesupport_introspection_c.h\n'}
+[0.575292] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/color__rosidl_typesupport_introspection_c.h\n'}
+[0.575501] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/pose__rosidl_typesupport_introspection_c.h\n'}
+[0.575738] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[0.576046] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/kill__rosidl_typesupport_introspection_c.h\n'}
+[0.576295] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/set_pen__rosidl_typesupport_introspection_c.h\n'}
+[0.576671] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/spawn__rosidl_typesupport_introspection_c.h\n'}
+[0.576939] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_absolute__rosidl_typesupport_introspection_c.h\n'}
+[0.577198] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_relative__rosidl_typesupport_introspection_c.h\n'}
+[0.578411] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail/rotate_absolute__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.578661] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/color__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.578896] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/pose__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.579131] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/kill__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.579372] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/set_pen__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.579598] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/spawn__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.579814] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_absolute__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.580050] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_relative__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.580295] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/environment/pythonpath.sh\n'}
+[0.580538] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/environment/pythonpath.dsv\n'}
+[0.581017] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim-1.4.3-py3.10.egg-info/PKG-INFO\n'}
+[0.581237] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim-1.4.3-py3.10.egg-info/SOURCES.txt\n'}
+[0.581455] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim-1.4.3-py3.10.egg-info/dependency_links.txt\n'}
+[0.581686] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim-1.4.3-py3.10.egg-info/top_level.txt\n'}
+[0.583492] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/__init__.py\n'}
+[0.583708] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/_turtlesim_s.ep.rosidl_typesupport_c.c\n'}
+[0.583939] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/_turtlesim_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[0.584157] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/_turtlesim_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[0.584435] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/action/__init__.py\n'}
+[0.584664] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/action/_rotate_absolute.py\n'}
+[0.584899] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/action/_rotate_absolute_s.c\n'}
+[0.585135] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/libturtlesim__rosidl_generator_py.so\n'}
+[0.585358] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/msg/__init__.py\n'}
+[0.585569] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/msg/_color.py\n'}
+[0.585779] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/msg/_color_s.c\n'}
+[0.586008] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/msg/_pose.py\n'}
+[0.586392] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/msg/_pose_s.c\n'}
+[0.586616] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/srv/__init__.py\n'}
+[0.586850] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/srv/_kill.py\n'}
+[0.587091] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/srv/_kill_s.c\n'}
+[0.587318] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/srv/_set_pen.py\n'}
+[0.587528] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/srv/_set_pen_s.c\n'}
+[0.587922] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/srv/_spawn.py\n'}
+[0.588159] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/srv/_spawn_s.c\n'}
+[0.588402] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/srv/_teleport_absolute.py\n'}
+[0.588649] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/srv/_teleport_absolute_s.c\n'}
+[0.588936] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/srv/_teleport_relative.py\n'}
+[0.589215] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/srv/_teleport_relative_s.c\n'}
+[0.589598] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/turtlesim_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so\n'}
+[0.589970] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/turtlesim_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so\n'}
+[0.590197] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/turtlesim_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so\n'}
+[0.590686] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/turtlesim_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so\n'}
+[0.591103] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/turtlesim_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so\n'}
+[0.592027] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/turtlesim_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so\n'}
+[0.592310] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/ament_index/resource_index/rust_packages/turtlesim\n'}
+[0.593247] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/rust/Cargo.toml\n'}
+[0.593467] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/rust/build.rs\n'}
+[0.593698] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/rust/src/action.rs\n'}
+[0.593910] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/rust/src/action/rmw.rs\n'}
+[0.594135] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/rust/src/lib.rs\n'}
+[0.594361] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/rust/src/msg.rs\n'}
+[0.594642] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/rust/src/msg/rmw.rs\n'}
+[0.595003] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/rust/src/srv.rs\n'}
+[0.595236] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/rust/src/srv/rmw.rs\n'}
+[0.595477] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/action/RotateAbsolute.idl\n'}
+[0.595740] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/msg/Color.idl\n'}
+[0.595974] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/msg/Pose.idl\n'}
+[0.596213] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/srv/Kill.idl\n'}
+[0.596440] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/srv/SetPen.idl\n'}
+[0.596683] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/srv/Spawn.idl\n'}
+[0.597045] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/srv/TeleportAbsolute.idl\n'}
+[0.597396] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/srv/TeleportRelative.idl\n'}
+[0.597627] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/action/RotateAbsolute.action\n'}
+[0.597887] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/msg/Color.msg\n'}
+[0.598136] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/msg/Pose.msg\n'}
+[0.598359] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/srv/Kill.srv\n'}
+[0.598612] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/srv/Kill_Request.msg\n'}
+[0.599006] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/srv/Kill_Response.msg\n'}
+[0.599274] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/srv/SetPen.srv\n'}
+[0.599521] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/srv/SetPen_Request.msg\n'}
+[0.599804] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/srv/SetPen_Response.msg\n'}
+[0.600030] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/srv/Spawn.srv\n'}
+[0.600294] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/srv/Spawn_Request.msg\n'}
+[0.600540] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/srv/Spawn_Response.msg\n'}
+[0.600799] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/srv/TeleportAbsolute.srv\n'}
+[0.601026] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/srv/TeleportAbsolute_Request.msg\n'}
+[0.601272] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/srv/TeleportAbsolute_Response.msg\n'}
+[0.601532] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/srv/TeleportRelative.srv\n'}
+[0.601746] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/srv/TeleportRelative_Request.msg\n'}
+[0.601999] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/srv/TeleportRelative_Response.msg\n'}
+[0.602537] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/lib/turtlesim/turtlesim_node\n'}
+[0.602818] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/lib/turtlesim/turtle_teleop_key\n'}
+[0.603044] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/lib/turtlesim/draw_square\n'}
+[0.603265] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/lib/turtlesim/mimic\n'}
+[0.604503] (-) TimerEvent: {}
+[0.604895] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/launch/multisim.launch.py\n'}
+[0.605132] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/ament_index/resource_index/package_run_dependencies/turtlesim\n'}
+[0.605515] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/ament_index/resource_index/parent_prefix_path/turtlesim\n'}
+[0.605758] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/environment/ament_prefix_path.sh\n'}
+[0.605982] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/environment/ament_prefix_path.dsv\n'}
+[0.606202] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/environment/path.sh\n'}
+[0.606415] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/environment/path.dsv\n'}
+[0.606632] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/local_setup.bash\n'}
+[0.606857] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/local_setup.sh\n'}
+[0.607123] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/local_setup.zsh\n'}
+[0.607340] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/local_setup.dsv\n'}
+[0.607754] (turtlesim) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/turtlesim/share/turtlesim/package.dsv\n'}
+[0.612933] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/ament_index/resource_index/packages/turtlesim\n'}
+[0.613433] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/cmake/rosidl_cmake-extras.cmake\n'}
+[0.613652] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[0.613870] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[0.614112] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[0.614322] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[0.614547] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[0.614773] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[0.615123] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/cmake/turtlesimConfig.cmake\n'}
+[0.615361] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/cmake/turtlesimConfig-version.cmake\n'}
+[0.615629] (turtlesim) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/turtlesim/share/turtlesim/package.xml\n'}
+[0.616446] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/lib/libturtlesim__rosidl_generator_c.so\n'}
+[0.617536] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/lib/libturtlesim__rosidl_typesupport_fastrtps_c.so\n'}
+[0.618641] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/lib/libturtlesim__rosidl_typesupport_fastrtps_cpp.so\n'}
+[0.619194] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/lib/libturtlesim__rosidl_typesupport_introspection_c.so\n'}
+[0.620000] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/lib/libturtlesim__rosidl_typesupport_c.so\n'}
+[0.621068] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/lib/libturtlesim__rosidl_typesupport_introspection_cpp.so\n'}
+[0.622057] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/lib/libturtlesim__rosidl_typesupport_cpp.so\n'}
+[0.641697] (turtlesim) StdoutLine: {'line': b"Listing '/root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim'...\n"}
+[0.643531] (turtlesim) StdoutLine: {'line': b"Listing '/root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/action'...\n"}
+[0.644153] (turtlesim) StdoutLine: {'line': b"Listing '/root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/msg'...\n"}
+[0.644294] (turtlesim) StdoutLine: {'line': b"Listing '/root/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/srv'...\n"}
+[0.644449] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/lib/libturtlesim__rosidl_generator_py.so\n'}
+[0.644678] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/share/turtlesim/images\n'}
+[0.645009] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/share/turtlesim/images/dashing.png\n'}
+[0.645342] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/share/turtlesim/images/galactic.png\n'}
+[0.645534] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/share/turtlesim/images/rolling.png\n'}
+[0.645757] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/share/turtlesim/images/foxy.png\n'}
+[0.645965] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/share/turtlesim/images/bouncy.png\n'}
+[0.646162] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/share/turtlesim/images/crystal.png\n'}
+[0.646381] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/share/turtlesim/images/ardent.png\n'}
+[0.646634] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/share/turtlesim/images/eloquent.png\n'}
+[0.646846] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/share/turtlesim/images/humble.png\n'}
+[0.647778] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/share/turtlesim/cmake/export_turtlesim__rosidl_generator_cExport.cmake\n'}
+[0.648014] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/share/turtlesim/cmake/export_turtlesim__rosidl_generator_cExport-release.cmake\n'}
+[0.648672] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/share/turtlesim/cmake/export_turtlesim__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[0.648921] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/share/turtlesim/cmake/export_turtlesim__rosidl_typesupport_fastrtps_cExport-release.cmake\n'}
+[0.649454] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/share/turtlesim/cmake/export_turtlesim__rosidl_generator_cppExport.cmake\n'}
+[0.650169] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/share/turtlesim/cmake/export_turtlesim__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[0.650397] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/share/turtlesim/cmake/export_turtlesim__rosidl_typesupport_fastrtps_cppExport-release.cmake\n'}
+[0.651320] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/share/turtlesim/cmake/turtlesim__rosidl_typesupport_introspection_cExport.cmake\n'}
+[0.651610] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/share/turtlesim/cmake/turtlesim__rosidl_typesupport_introspection_cExport-release.cmake\n'}
+[0.652308] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/share/turtlesim/cmake/turtlesim__rosidl_typesupport_cExport.cmake\n'}
+[0.652534] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/share/turtlesim/cmake/turtlesim__rosidl_typesupport_cExport-release.cmake\n'}
+[0.653268] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/share/turtlesim/cmake/turtlesim__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[0.653483] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/share/turtlesim/cmake/turtlesim__rosidl_typesupport_introspection_cppExport-release.cmake\n'}
+[0.654145] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/share/turtlesim/cmake/turtlesim__rosidl_typesupport_cppExport.cmake\n'}
+[0.654399] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/share/turtlesim/cmake/turtlesim__rosidl_typesupport_cppExport-release.cmake\n'}
+[0.655095] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/share/turtlesim/cmake/export_turtlesim__rosidl_generator_pyExport.cmake\n'}
+[0.655438] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/turtlesim/share/turtlesim/cmake/export_turtlesim__rosidl_generator_pyExport-release.cmake\n'}
+[0.657475] (turtlesim) CommandEnded: {'returncode': 0}
+[0.690073] (turtlesim) JobEnded: {'identifier': 'turtlesim', 'rc': 0}
+[0.690922] (-) EventReactorShutdown: {}

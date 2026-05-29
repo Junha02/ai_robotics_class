@@ -1,0 +1,26 @@
+services:
+  ros2:
+    platform: ${DOCKER_PLATFORM:-linux/arm64}
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        ROS_DISTRO: ${ROS_DISTRO:-humble}
+    container_name: ai_robotics_ros2
+    working_dir: /root/ros2_ws
+    tty: true
+    stdin_open: true
+    command: start-novnc
+    environment:
+      ROS_DISTRO: ${ROS_DISTRO:-humble}
+      COLCON_WS: /root/ros2_ws
+      ROS_DOMAIN_ID: 0
+      RMW_IMPLEMENTATION: rmw_fastrtps_cpp
+      DISPLAY: :1
+      NOVNC_PORT: 6080
+      VNC_PORT: 5901
+      VNC_GEOMETRY: 1440x900x24
+    ports:
+      - "127.0.0.1:6080:6080"
+    volumes:
+      - ./ros2_ws:/root/ros2_ws:cached

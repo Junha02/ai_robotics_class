@@ -1,0 +1,16 @@
+package.xml
+setup.cfg
+setup.py
+my_first_package/__init__.py
+my_first_package/face_turtle_teleop.py
+my_first_package/my_first_node.py
+my_first_package/my_publisher.py
+my_first_package/my_subscriber.py
+my_first_package.egg-info/PKG-INFO
+my_first_package.egg-info/SOURCES.txt
+my_first_package.egg-info/dependency_links.txt
+my_first_package.egg-info/entry_points.txt
+my_first_package.egg-info/requires.txt
+my_first_package.egg-info/top_level.txt
+my_first_package.egg-info/zip-safe
+resource/my_first_package

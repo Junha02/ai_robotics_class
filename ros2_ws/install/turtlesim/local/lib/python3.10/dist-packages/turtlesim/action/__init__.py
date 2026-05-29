@@ -1,0 +1,1 @@
+/root/ros2_ws/build/turtlesim/rosidl_generator_py/turtlesim/action/__init__.py

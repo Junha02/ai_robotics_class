@@ -1,0 +1,31 @@
+[0.000000] (-) TimerEvent: {}
+[0.000180] (-) JobUnselected: {'identifier': 'turtlesim'}
+[0.000298] (my_first_package) JobQueued: {'identifier': 'my_first_package', 'dependencies': OrderedDict()}
+[0.000410] (my_first_package) JobStarted: {'identifier': 'my_first_package'}
+[0.090975] (-) TimerEvent: {}
+[0.191525] (-) TimerEvent: {}
+[0.296605] (-) TimerEvent: {}
+[0.382033] (my_first_package) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/root/ros2_ws/build/my_first_package/build', '--no-deps', 'symlink_data'], 'cwd': '/root/ros2_ws/build/my_first_package', 'env': {'HOSTNAME': '7437260acce2', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/root', 'OLDPWD': '/root/ros2_ws', 'ROS_PYTHON_VERSION': '3', 'ROS_DISTRO': 'humble', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'VNC_GEOMETRY': '1440x900x24', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'RMW_IMPLEMENTATION': 'rmw_fastrtps_cpp', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'DEBIAN_FRONTEND': 'noninteractive', 'COLCON_WS': '/root/ros2_ws', 'NOVNC_PORT': '6080', 'PWD': '/root/ros2_ws/build/my_first_package', 'LC_ALL': 'en_US.UTF-8', 'PYTHONPATH': '/root/ros2_ws/build/my_first_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/my_first_package/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VNC_PORT': '5901'}, 'shell': False}
+[0.397750] (-) TimerEvent: {}
+[0.495964] (my_first_package) StdoutLine: {'line': b'running develop\n'}
+[0.498491] (-) TimerEvent: {}
+[0.548708] (my_first_package) StdoutLine: {'line': b'running egg_info\n'}
+[0.549308] (my_first_package) StdoutLine: {'line': b'writing my_first_package.egg-info/PKG-INFO\n'}
+[0.549757] (my_first_package) StdoutLine: {'line': b'writing dependency_links to my_first_package.egg-info/dependency_links.txt\n'}
+[0.550355] (my_first_package) StdoutLine: {'line': b'writing entry points to my_first_package.egg-info/entry_points.txt\n'}
+[0.550781] (my_first_package) StdoutLine: {'line': b'writing requirements to my_first_package.egg-info/requires.txt\n'}
+[0.551072] (my_first_package) StdoutLine: {'line': b'writing top-level names to my_first_package.egg-info/top_level.txt\n'}
+[0.554664] (my_first_package) StdoutLine: {'line': b"reading manifest file 'my_first_package.egg-info/SOURCES.txt'\n"}
+[0.555760] (my_first_package) StdoutLine: {'line': b"writing manifest file 'my_first_package.egg-info/SOURCES.txt'\n"}
+[0.556722] (my_first_package) StdoutLine: {'line': b'running build_ext\n'}
+[0.557063] (my_first_package) StdoutLine: {'line': b'Creating /root/ros2_ws/install/my_first_package/lib/python3.10/site-packages/my-first-package.egg-link (link to .)\n'}
+[0.558117] (my_first_package) StdoutLine: {'line': b'Installing face_turtle_teleop script to /root/ros2_ws/install/my_first_package/lib/my_first_package\n'}
+[0.558837] (my_first_package) StdoutLine: {'line': b'Installing my_first_node script to /root/ros2_ws/install/my_first_package/lib/my_first_package\n'}
+[0.559450] (my_first_package) StdoutLine: {'line': b'Installing my_publisher script to /root/ros2_ws/install/my_first_package/lib/my_first_package\n'}
+[0.559997] (my_first_package) StdoutLine: {'line': b'Installing my_subscriber script to /root/ros2_ws/install/my_first_package/lib/my_first_package\n'}
+[0.560752] (my_first_package) StdoutLine: {'line': b'\n'}
+[0.561025] (my_first_package) StdoutLine: {'line': b'Installed /root/ros2_ws/build/my_first_package\n'}
+[0.561304] (my_first_package) StdoutLine: {'line': b'running symlink_data\n'}
+[0.576734] (my_first_package) CommandEnded: {'returncode': 0}
+[0.589944] (my_first_package) JobEnded: {'identifier': 'my_first_package', 'rc': 0}
+[0.591087] (-) EventReactorShutdown: {}
